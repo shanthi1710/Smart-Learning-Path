@@ -1,0 +1,352 @@
+:root {
+  --bg-color: #f4f4f4;
+  --text-color: #000;
+  --container-bg: #fff;
+  --input-bg: #fff;
+  --input-border: #ddd;
+  --button-bg: linear-gradient(135deg, #6a11cb, #2575fc);
+  --button-toast:linear-gradient(90deg, #ff0033, #ff0066);
+  --button-hover-bg: linear-gradient(135deg, #4f2bd4, #5a6dff);
+  --button-border: #6a11cb;
+  --logout-bg: #ff4d4d;
+  --logout-hover-bg: #cc0000;
+  --navbar-bg: #f0eeee;
+}
+
+.dark-theme {
+  --bg-color: #121212;
+  --text-color: #eaeaea;
+  --container-bg: #1e1e1e;
+  --input-bg: #2a2a2a;
+  --input-border: #444;
+  --button-bg: linear-gradient(135deg, #3a0ca3, #4361ee);
+  --button-toast: linear-gradient(90deg, #ff4d6d, #ff006e);
+  --button-hover-bg: linear-gradient(135deg, #4f2bd4, #5a6dff);
+  --logout-bg: #ff4d4d;
+  --logout-hover-bg: #ff6666;
+  --navbar-bg: #1f1f1f;
+}
+
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+body:not(.login-page):not(.signup-page) {
+  display: block;
+  align-items: unset;
+  justify-content: unset;
+  height: auto;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--button-bg);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+.delete-btn {
+  margin-top: 10px;
+}
+
+.toast.confirm {
+  background: #fff;
+  border-left: 5px solid #ff9800;
+  color: #000;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.confirm-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.confirm-buttons .yes-btn {
+  padding: 10px 20px;
+  background: var(--button-toast);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.confirm-buttons .no-btn {
+  padding: 10px 20px;
+  background: #6c757d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.dark-theme .toast.confirm {
+  background: var(--container-bg);
+  color: var(--text-color);
+  border-left-color: #ffbb33;  
+}
+
+.dark-theme .confirm-buttons .yes-btn {
+  background: var(--button-toast);
+  color: #fff;
+}
+
+.dark-theme .confirm-buttons .yes-btn:hover {
+  background: var(--button-hover-bg);
+}
+
+.dark-theme .confirm-buttons .no-btn {
+  background: #444;
+  color: #fff;
+}
+
+.dark-theme .confirm-buttons .no-btn:hover {
+  background: #666;
+}
+
+
+button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: var(--button-bg);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+button:hover {
+  background: var(--button-hover-bg);
+  transform: scale(1.01);
+}
+
+
+
+#toastContainer {
+  position: fixed;
+  right: 20px;
+  top: 20px;
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Toast Box */
+.toast {
+  padding: 12px 18px;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  animation: slideIn 0.3s ease-in-out;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Toast types */
+.toast.success { background: linear-gradient(90deg, #0ac900, #29d63c); }
+.toast.error   { background: linear-gradient(90deg, #ff0033, #ff0066); }
+
+/* Hide animation */
+.toast.hide {
+  opacity: 0;
+  transform: translateX(120%);
+}
+
+@keyframes slideIn {
+  from { transform: translateX(120%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--navbar-bg);
+  color: var(--text-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 2rem;
+  z-index: 1000;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo-img {
+  height: 38px;
+  width: auto;
+  border-radius: 8px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+  transform: scale(1.05);
+}
+
+.logo-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #000000;
+  letter-spacing: 0.3px;
+  user-select: none;
+  transition: color 0.3s ease;
+}
+
+.dark-theme .logo-text {
+  color: #eaeaea;
+}
+
+.navbar-left,
+.navbar-center,
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-center {
+  flex: 1;
+  justify-content: center;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-links li a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+  opacity: 0.9;
+}
+
+.dark-theme .nav-links li a {
+  color: #eaeaea;
+}
+ 
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logout {
+  background-color: var(--logout-bg);
+  color: #000000;
+  padding: 0.55rem 1rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.logout:hover {
+  background-color: var(--logout-hover-bg);
+}
+
+
+
+
+#themeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #a6aaaf;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+#themeBtn:hover {
+  background-color: #676b72;
+  transform: scale(1.05);
+}
+
+.dark-theme #themeBtn {
+  background-color: #2a2a2a;
+  color: #f4f4f4;
+}
+ 
+body.login-page .theme-toggle,
+body.signup-page .theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #a6aaaf;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+body.login-page .theme-toggle:hover,
+body.signup-page .theme-toggle:hover {
+  background-color: #676b72;
+  transform: scale(1.05);
+}
+
+.dark-theme.login-page .theme-toggle,
+.dark-theme.signup-page .theme-toggle {
+  background-color: #2a2a2a;
+  color: #f4f4f4;
+}
+

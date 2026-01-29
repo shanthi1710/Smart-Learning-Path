@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz | Learning Path</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/quiz.css" />
+</head>
+<body>
+  <div id="toastContainer"></div>
+  <div id="navbar"></div>
+
+  <main class="quiz-page">
+    <section class="quiz-container">
+
+      <div class="quiz-header">
+        <h2 id="quizTitle">Quiz</h2>
+        <button id="closeQuiz" class="quiz-close">✕</button>
+      </div>
+
+      <div id="quizBody" class="quiz-body">Loading questions...</div>
+
+     
+      <footer class="quiz-footer">
+        <button id="submitQuiz" class="btn quiz-submit">Submit Quiz</button>
+      </footer>
+
+    </section>
+  </main>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/toast.js"></script> 
+  <script src="../js/quiz.js"></script>
+
+  <script>
+  const params = new URLSearchParams(window.location.search);
+  const courseId = params.get('courseId');
+  const level = params.get('level');
+  const userId = params.get('userId');
+
+  window.addEventListener('DOMContentLoaded', () => {
+    if (level && courseId && userId) {
+      Quiz.open({ courseId, level, userId });
+      document.getElementById('quizTitle').innerText = `Quiz — ${level}`;
+    }
+  });
+
+  document.getElementById("closeQuiz").addEventListener("click", () => {
+    window.history.back();
+  });
+</script>
+
+</body>
+</html>

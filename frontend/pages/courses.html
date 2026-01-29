@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Courses | Learning Path</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/courses.css" />
+  <link rel="stylesheet" href="../css/popup.css" />
+</head>
+<body>
+  <div id="toastContainer"></div>
+  <div id="navbar"></div>
+
+  <main class="courses-page">
+
+    <div class="course-top-bar">
+
+    <div class="course-search">
+      <input type="text" id="searchInput" placeholder="Search courses..." />
+    </div>
+
+    <div class="course-filter">
+      <label for="courseLevel">Select Level:</label>  
+      <select id="courseLevel">
+        <option value="beginner" selected>Beginner</option>
+        <option value="medium">Intermediate</option>
+        <option value="advanced">Advanced</option>
+      </select>
+    </div>
+
+    </div>
+    <section class="courses-section">
+      <div class="cards" id="course-list"> </div>
+    </section>
+  </main>
+
+  
+  <script src="../js/navbar.js"></script>
+  <script src="../js/toast.js"></script> 
+  <script src="../js/popup.js"></script>
+  <script src="../js/courses.js"></script>
+
+</body>
+</html>

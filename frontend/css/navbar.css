@@ -1,0 +1,151 @@
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--navbar-bg);
+  color: var(--text-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 2rem;
+  z-index: 1000;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo-img {
+  height: 38px;
+  width: auto;
+  border-radius: 8px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+  transform: scale(1.05);
+}
+
+.logo-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #000000;
+  letter-spacing: 0.3px;
+  user-select: none;
+  transition: color 0.3s ease;
+}
+.navbar-left,
+.navbar-center,
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-center {
+  flex: 1;
+  justify-content: center;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-links li a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+  opacity: 0.9;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+ 
+
+#themeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #a6aaaf;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+/* ---------------- DARK MODE ---------------- */
+
+.dark-theme .logo-text {
+  color: #eaeaea;
+}
+.dark-theme .nav-links li a {
+  color: #eaeaea;
+}
+ 
+#themeBtn:hover {
+  background-color: #676b72;
+  transform: scale(1.05);
+}
+
+.dark-theme #themeBtn {
+  background-color: #2a2a2a;
+  color: #f4f4f4;
+}
+ 
+body.login-page .theme-toggle,
+body.signup-page .theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #a6aaaf;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+body.login-page .theme-toggle:hover,
+body.signup-page .theme-toggle:hover {
+  background-color: #676b72;
+  transform: scale(1.05);
+}
+
+.dark-theme.login-page .theme-toggle,
+.dark-theme.signup-page .theme-toggle {
+  background-color: #2a2a2a;
+  color: #f4f4f4;
+}
+

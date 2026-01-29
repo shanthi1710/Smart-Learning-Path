@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile | Learning Path</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/profile.css" />
+   
+</head>
+<body class="profile-page">
+  <div id="toastContainer"></div>
+
+  <div id="navbar">
+    
+  </div>
+
+  <main class="profile-container">
+    <div class="profile-card">
+       
+      <div class="profile-header">
+        <img src="../assets//profile.png" alt="User Avatar" class="profile-avatar" />
+        <h2 id="profileName">Loading...</h2>
+        <p id="profileEmail" class="email-text"></p>
+      </div>
+
+       
+      <div class="profile-details">
+        <div class="detail"><strong>Full Name:</strong> <span id="detailName">Loading...</span></div>
+        <div class="detail"><strong>Email:</strong> <span id="detailEmail">Loading...</span></div>
+        <div class="detail"><strong>Location:</strong> <span id="detailLocation">Fetching...</span></div>
+      </div>
+ 
+      <div class="profile-actions">
+        <button id="editBtn" class="btn btn-primary">Edit Profile</button>
+         <button id="logoutBtn" class="logout">Logout</button>
+      </div>
+ 
+      <div id="editFormContainer" class="edit-form hidden">
+      <h3>Edit Profile</h3>
+
+      <input type="text" id="editName" placeholder="Enter full name" />
+      <input type="email" id="editEmail" placeholder="Enter email" />
+      <input type="text" id="editLocation" placeholder="Enter location (e.g., Balewadi, Pune)" />
+
+      <button id="saveBtn" class="btn btn-primary">Save Changes</button>
+</div>
+
+    </div>
+  </main>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/toast.js"></script> 
+  <script src="../js/profile.js"></script>
+</body>
+</html>

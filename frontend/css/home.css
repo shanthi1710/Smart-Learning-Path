@@ -1,0 +1,128 @@
+.home-wrapper {
+  width: 90%;
+  margin: auto;
+  max-width: 1200px;
+  padding-top: 20px;
+}
+
+.banner {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  padding: 40px;
+  color: white;
+  border-radius: 18px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.categories-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.level-cards {
+  display: flex;
+  gap: 20px;
+}
+
+.level-card {
+  flex: 1;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.2s ease;
+}
+
+.level-card:hover {
+  transform: translateY(-5px);
+  border-color: #6a11cb;
+}
+
+.recommend-section {
+  margin-top: 40px;
+}
+
+.recommended-cards {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+
+.rec-card {
+  min-width: 250px;
+  padding: 18px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.btn-primary {
+  background: #6a11cb;
+  padding: 12px 30px;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* ---------------- DARK MODE ---------------- */
+.dark-theme {
+  background-color: #111;
+  color: #f1f1f1;
+}
+
+.dark-theme .hero-banner {
+  background: linear-gradient(135deg, #4b0082, #0a4cff);
+  color: #fff;
+}
+
+.dark-theme .level-card {
+  background: #1a1a1a;
+  color: #e6e6e6;
+  border: 1px solid #333;
+}
+
+.dark-theme .level-card:hover {
+  border-color: #9b5cff;
+  transform: translateY(-5px);
+}
+
+.dark-theme .rec-card {
+  background: #1a1a1a;
+  color: #e6e6e6;
+  border: 1px solid #333;
+}
+
+.dark-theme h2,
+.dark-theme h3,
+.dark-theme h4 {
+  color: #fff;
+}
+
+.dark-theme .btn-primary {
+  background: #9b5cff;
+  color: white;
+}
+
+.dark-theme .btn-primary:hover {
+  opacity: 0.9;
+}
+
+.dark-theme .recommended-cards::-webkit-scrollbar {
+  height: 6px;
+}
+
+.dark-theme .recommended-cards::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 10px;
+}
+
+.dark-theme .recommended-cards::-webkit-scrollbar-track {
+  background: #222;
+}

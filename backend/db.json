@@ -1,0 +1,723 @@
+{
+  "users": [
+    {
+      "id": 1763399540697,
+      "fullname": "Shanthinath",
+      "email": "shanthinath@gmail.com",
+      "password": "Shanthi@1710",
+      "location": {
+        "location": "pune "
+      }
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "HTML Basics",
+      "level": "beginner",
+      "description": "Learn how to structure web pages using HTML tags and elements.",
+      "image": "/frontend/assets/html.png",
+      "points": [
+        "Understand HTML structure",
+        "Learn basic tags and elements",
+        "Create your first webpage"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "CSS Fundamentals",
+      "level": "beginner",
+      "description": "Understand CSS selectors, styling properties, and layout techniques.",
+      "image": "/frontend/assets/css.png",
+      "points": [
+        "Learn selectors & properties",
+        "Understand colors & fonts",
+        "Build simple layouts"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "JavaScript Essentials",
+      "level": "beginner",
+      "description": "Learn JS basics: variables, loops, functions, and DOM intro.",
+      "image": "/frontend/assets/js.png",
+      "points": [
+        "Variables & Data Types",
+        "Loops & Functions",
+        "Basic DOM manipulation"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Git & GitHub Basics",
+      "level": "beginner",
+      "description": "Learn version control, commits, push/pull, and GitHub repository.",
+      "image": "/frontend/assets/git.png",
+      "points": [
+        "Version control basics",
+        "Understanding commits",
+        "Working with GitHub"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Responsive Web Design",
+      "level": "beginner",
+      "description": "Learn flexbox, grid, and responsive layouts.",
+      "image": "/frontend/assets/css.png",
+      "points": [
+        "Mobile-first design",
+        "Flexbox and Grid",
+        "Responsive layouts"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Bootstrap Basics",
+      "level": "beginner",
+      "description": "Build websites quickly using Bootstrap components.",
+      "image": "/frontend/assets/bootstrap.png",
+      "points": [
+        "Bootstrap components",
+        "Grid system",
+        "Responsive utilities"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Intro to Web Hosting",
+      "level": "beginner",
+      "description": "Learn deploying static websites using Netlify.",
+      "image": "/frontend/assets/deploy.png",
+      "points": [
+        "Deploy on Netlify",
+        "Manage web hosting",
+        "Understand DNS basics"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Node.js Beginner",
+      "level": "beginner",
+      "description": "Learn what Node.js is, npm usage, and modular programming.",
+      "image": "/frontend/assets/node.png",
+      "points": [
+        "Understand Node basics",
+        "NPM package usage",
+        "Create simple modules"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Basic API Concepts",
+      "level": "beginner",
+      "description": "Understand what APIs are and how HTTP requests work.",
+      "image": "/frontend/assets/api.png",
+      "points": [
+        "HTTP basics",
+        "API endpoints",
+        "JSON request handling"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "React Basics",
+      "level": "beginner",
+      "description": "Learn JSX, components and first React project.",
+      "image": "/frontend/assets/react.png",
+      "points": [
+        "JSX introduction",
+        "Functional components",
+        "Props & basic state"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Figma for Developers",
+      "level": "beginner",
+      "description": "Learn how to inspect designs, export assets and follow UI.",
+      "image": "/frontend/assets/ui.png",
+      "points": [
+        "Inspect layouts",
+        "Extract assets",
+        "Understand design systems"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "TypeScript Basics",
+      "level": "beginner",
+      "description": "Understand types, interfaces, and compile-time safety.",
+      "image": "/frontend/assets/ts.png",
+      "points": [
+        "Strong typing",
+        "Interfaces & Types",
+        "Compile-time checks"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Intermediate JavaScript",
+      "level": "medium",
+      "description": "Master DOM manipulation, events, ES6 features, and API integration.",
+      "image": "/frontend/assets/js.png",
+      "points": [
+        "DOM manipulation",
+        "Event handling",
+        "ES6 advanced concepts"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "React Intermediate",
+      "level": "medium",
+      "description": "Learn hooks, state, props, routing, and API calls.",
+      "image": "/frontend/assets/react.png",
+      "points": [
+        "React Hooks",
+        "State Management",
+        "React Router"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Node.js Intermediate",
+      "level": "medium",
+      "description": "Build REST APIs with Express, routing, and middleware.",
+      "image": "/frontend/assets/node.png",
+      "points": [
+        "Express routing",
+        "Middleware usage",
+        "Build REST APIs"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "MongoDB with Node",
+      "level": "medium",
+      "description": "Perform CRUD operations with MongoDB and Mongoose ORM.",
+      "image": "/frontend/assets/mongo.png",
+      "points": [
+        "CRUD operations",
+        "Mongoose models",
+        "Database relations"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Authentication Systems",
+      "level": "medium",
+      "description": "Build login/register using JWT authentication.",
+      "image": "/frontend/assets/auth.png",
+      "points": [
+        "JWT authentication",
+        "Token handling",
+        "Secure login/register"
+      ]
+    },
+    {
+      "id": 18,
+      "title": "API Testing with Postman",
+      "level": "medium",
+      "description": "Learn how to test APIs using Postman and automation.",
+      "image": "/frontend/assets/postman.png",
+      "points": [
+        "Postman basics",
+        "API test cases",
+        "Automation testing"
+      ]
+    },
+    {
+      "id": 19,
+      "title": "SQL & Database Basics",
+      "level": "medium",
+      "description": "Learn SQL commands, joins, relations, and indexing.",
+      "image": "/frontend/assets/sql.png",
+      "points": [
+        "SQL CRUD",
+        "Table relationships",
+        "Joins & indexing"
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Next.js Fundamentals",
+      "level": "medium",
+      "description": "Server-side rendering, routing, fetch API using Next.js.",
+      "image": "/frontend/assets/next.png",
+      "points": [
+        "SSR basics",
+        "Next routing",
+        "API routes"
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Redux Toolkit",
+      "level": "medium",
+      "description": "Learn Redux state management for large scale apps.",
+      "image": "/frontend/assets/redux.png",
+      "points": [
+        "Redux store",
+        "Slices & reducers",
+        "Global state management"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "UI State Management",
+      "level": "medium",
+      "description": "Manage global UI state using Context API and reducers.",
+      "image": "/frontend/assets/ui.png",
+      "points": [
+        "Context API",
+        "Reducers & actions",
+        "UI-level state"
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Unit Testing",
+      "level": "medium",
+      "description": "Write Jest tests for frontend and backend.",
+      "image": "/frontend/assets/test.png",
+      "points": [
+        "Jest basics",
+        "Mocking functions",
+        "Testing components"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Google OAuth Integration",
+      "level": "medium",
+      "description": "Implement Google login using OAuth APIs.",
+      "image": "/frontend/assets/auth.png",
+      "points": [
+        "Google OAuth setup",
+        "Secure login",
+        "Token management"
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Advanced JavaScript",
+      "level": "advanced",
+      "description": "Deep dive into closures, async/await, web workers, and performance.",
+      "image": "/frontend/assets/js.png",
+      "points": [
+        "Closures & scopes",
+        "Async/await mastery",
+        "Performance optimization"
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Advanced Node.js",
+      "level": "advanced",
+      "description": "Clustering, load balancing, scaling, and optimizing apps.",
+      "image": "/frontend/assets/node.png",
+      "points": [
+        "Clustering",
+        "Load balancing",
+        "Scaling applications"
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Microservices Architecture",
+      "level": "advanced",
+      "description": "Distributed services, service registry, and API gateways.",
+      "image": "/frontend/assets/api.png",
+      "points": [
+        "Service registry",
+        "API gateway",
+        "Distributed architecture"
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Docker & Containerization",
+      "level": "advanced",
+      "description": "Containerize Node apps and deploy using Docker.",
+      "image": "/frontend/assets/docker.png",
+      "points": [
+        "Docker basics",
+        "Container deployment",
+        "Docker Compose"
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Kubernetes Deployment",
+      "level": "advanced",
+      "description": "Deploy, manage, and scale apps using Kubernetes.",
+      "image": "/frontend/assets/k8s.png",
+      "points": [
+        "K8s pods & services",
+        "Deployment configs",
+        "Scaling strategies"
+      ]
+    },
+    {
+      "id": 30,
+      "title": "System Design",
+      "level": "advanced",
+      "description": "Learn scalability, caching, CDNs, queues, and load balancers.",
+      "image": "/frontend/assets/design.png",
+      "points": [
+        "Scalability patterns",
+        "Caching strategies",
+        "Load balancers"
+      ]
+    },
+    {
+      "id": 31,
+      "title": "GraphQL",
+      "level": "advanced",
+      "description": "Build GraphQL API schemas and resolvers.",
+      "image": "/frontend/assets/graphql.png",
+      "points": [
+        "GraphQL schema",
+        "Resolvers",
+        "Queries & mutations"
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Web Security",
+      "level": "advanced",
+      "description": "Learn OWASP top 10, CORS, rate limiting, and security policies.",
+      "image": "/frontend/assets/security.png",
+      "points": [
+        "OWASP Top 10",
+        "CORS policies",
+        "Security best practices"
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Redis Caching",
+      "level": "advanced",
+      "description": "Improve backend speed using Redis caching.",
+      "image": "/frontend/assets/redis.png",
+      "points": [
+        "Redis basics",
+        "Cache strategies",
+        "Performance improvement"
+      ]
+    },
+    {
+      "id": 34,
+      "title": "CI/CD Automation",
+      "level": "advanced",
+      "description": "Automate deployments with GitHub Actions.",
+      "image": "/frontend/assets/ci.png",
+      "points": [
+        "CI pipeline",
+        "CD workflows",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "id": 35,
+      "title": "WebSockets & Realtime Apps",
+      "level": "advanced",
+      "description": "Build realtime chat apps using Socket.io.",
+      "image": "/frontend/assets/websocket.png",
+      "points": [
+        "Realtime communication",
+        "Socket.io basics",
+        "Building chat apps"
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Cloud Deployment",
+      "level": "advanced",
+      "description": "Deploy Node.js to AWS / Azure / GCP with CI/CD setup.",
+      "image": "/frontend/assets/cloud.png",
+      "points": [
+        "Cloud platforms",
+        "Server deployment",
+        "CI/CD pipelines"
+      ]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 104,
+      "level": "medium",
+      "question": "What does 'this' keyword refer to in JavaScript?",
+      "options": [
+        "Global object always",
+        "Current execution context or object",
+        "Top-level window object",
+        "Parent function"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 105,
+      "level": "medium",
+      "question": "Which method converts JSON string into JavaScript object?",
+      "options": [
+        "JSON.stringify()",
+        "JSON.parse()",
+        "parseInt()",
+        "toObject()"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 106,
+      "level": "medium",
+      "question": "Which operator is used to check both value and type?",
+      "options": [
+        "==",
+        "===",
+        "!=",
+        "="
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 107,
+      "level": "medium",
+      "question": "What will typeof null return?",
+      "options": [
+        "object",
+        "null",
+        "undefined",
+        "number"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": 108,
+      "level": "medium",
+      "question": "Which array method returns a new array without modifying the original?",
+      "options": [
+        "push()",
+        "splice()",
+        "map()",
+        "pop()"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": 109,
+      "level": "medium",
+      "question": "Which keyword stops event propagation?",
+      "options": [
+        "cancelEvent()",
+        "stopPropagation()",
+        "preventDefault()",
+        "stopEvent()"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 110,
+      "level": "medium",
+      "question": "What will be the output of: typeof NaN?",
+      "options": [
+        "NaN",
+        "number",
+        "undefined",
+        "object"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 111,
+      "level": "medium",
+      "question": "Which loop guarantees at least one execution of the loop body?",
+      "options": [
+        "for loop",
+        "while loop",
+        "do...while loop",
+        "for...of loop"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": 112,
+      "level": "medium",
+      "question": "What does 'strict mode' do in JavaScript?",
+      "options": [
+        "Allows undeclared variables",
+        "Prevents using reserved keywords as variable names",
+        "Automatically optimizes memory",
+        "Allows duplicate parameters"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 113,
+      "level": "medium",
+      "question": "Which statement is true about 'let' keyword?",
+      "options": [
+        "It is function-scoped",
+        "It can be redeclared",
+        "It is block-scoped",
+        "It must always be constant"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": 211,
+      "level": "advanced",
+      "question": "What does process.nextTick() do in Node.js?",
+      "options": [
+        "Executes callback after current function and before event loop continues",
+        "Schedules a task after setTimeout",
+        "Pauses event loop temporarily",
+        "Executes callback in a different thread"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": 212,
+      "level": "advanced",
+      "question": "Which of the following is NOT a microtask in JavaScript?",
+      "options": [
+        "Promise.then()",
+        "process.nextTick()",
+        "setTimeout()",
+        "queueMicrotask()"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": 213,
+      "level": "advanced",
+      "question": "What does `cluster` module do in Node.js?",
+      "options": [
+        "Creates a separate process for each HTTP request",
+        "Creates multiple Node.js processes sharing the same server port",
+        "Runs code in background thread",
+        "Caches database connections"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 214,
+      "level": "advanced",
+      "question": "Which module is used for handling cryptographic functions in Node.js?",
+      "options": [
+        "secure",
+        "crypto",
+        "hash",
+        "bcrypt"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 215,
+      "level": "advanced",
+      "question": "What is the purpose of `helmet` middleware in Express?",
+      "options": [
+        "Handles routing",
+        "Secures HTTP headers",
+        "Adds HTTPS certificate",
+        "Rate limiting"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 216,
+      "level": "advanced",
+      "question": "Which database approach is best for horizontal scaling?",
+      "options": [
+        "SQL (Relational)",
+        "NoSQL (Document-based)",
+        "Graph DB",
+        "CSV-based storage"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 217,
+      "level": "advanced",
+      "question": "What does CORS primarily control?",
+      "options": [
+        "Server caching",
+        "Cross-origin resource sharing permissions",
+        "Compression of data",
+        "Execution of Node event loop"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 218,
+      "level": "advanced",
+      "question": "In JWT, what part contains user information?",
+      "options": [
+        "Header",
+        "Payload",
+        "Signature",
+        "Token key"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": 219,
+      "level": "advanced",
+      "question": "Which Node.js function is used to stream data efficiently?",
+      "options": [
+        "fs.readFile()",
+        "fs.readFileSync()",
+        "fs.createReadStream()",
+        "path.resolve()"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": 220,
+      "level": "advanced",
+      "question": "Which HTTP header is used for caching validation?",
+      "options": [
+        "Cache-Control",
+        "Content-Type",
+        "ETag",
+        "Authorization"
+      ],
+      "answerIndex": 2
+    }
+  ],
+  "mycourses": [
+    {
+      "id": 1763446262059,
+      "userId": null,
+      "courseId": 1,
+      "progress": 0,
+      "assignedLevel": "beginner",
+      "createdAt": "2025-11-18T06:11:02.059Z"
+    },
+    {
+      "id": 1763446273958,
+      "userId": null,
+      "courseId": 1,
+      "progress": 0,
+      "assignedLevel": "beginner",
+      "createdAt": "2025-11-18T06:11:13.958Z"
+    },
+    {
+      "id": 1763446318232,
+      "userId": null,
+      "courseId": 8,
+      "progress": 0,
+      "assignedLevel": "beginner",
+      "createdAt": "2025-11-18T06:11:58.232Z"
+    },
+    {
+      "id": 1763459815877,
+      "userId": 1763399540697,
+      "courseId": 1,
+      "progress": 0,
+      "assignedLevel": "beginner",
+      "createdAt": "2025-11-18T09:56:55.878Z"
+    }
+  ]
+}

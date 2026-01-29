@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Learning Path</title>
+
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/home.css" />
+
+</head>
+<body>
+  <div id="toastContainer"></div>
+
+  <div id="navbar"></div>
+
+  <main class="home-wrapper">
+
+    <section class="banner">
+      <h1 id="welcomeUser">Welcome!</h1>
+      <p id="welcomeSub"> </p>
+    </section>
+ 
+    <section class="categories-section">
+      <h2>Choose Your Learning Level</h2>
+
+      <div class="level-cards">
+        <div class="level-card" data-level="beginner">
+          <h3>Beginner</h3>
+          <p>Start your journey with basic concepts.</p>
+        </div>
+
+        <div class="level-card" data-level="medium">
+          <h3>Intermediate</h3>
+          <p>Enhance your skills with mini-projects.</p>
+        </div>
+
+        <div class="level-card" data-level="advanced">
+          <h3>Advanced</h3>
+          <p>Work on real-world projects & deep dive.</p>
+        </div>
+      </div>
+    </section>
+
+     
+    <section class="recommend-section">
+      <h2>We Think You’ll Like This Course</h2>
+      <div id="recommendedCourses" class="recommended-cards">
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button id="continueBtn" class="btn-primary">Continue Learning</button>
+    </footer>
+
+  </main>
+
+  <script src="../js/navbar.js"></script>
+
+  <script src="../js/toast.js"></script> 
+
+  <script src="../js/home.js"></script>
+</body>
+</html>
